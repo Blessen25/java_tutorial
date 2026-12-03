@@ -1,13 +1,14 @@
-package test;
-import org.junit.jupiter.api.Test;
+class Geeks
+{
+    public static void main(String[] args)
+    {
+        // boolean type value
+        boolean value = true;
 
-public class CalculatorTest {
+        // static toString() method of Boolean class
+        String output = Boolean.toString(value);
 
-    @Test
-    void testAdd() {
-
-        a = 20;
-        b = 10;
-        sum = a + b;
+        // printing the value
+        System.out.println(output);
     }
 }
